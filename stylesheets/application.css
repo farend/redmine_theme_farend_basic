@@ -264,13 +264,6 @@ div.wiki li {
     padding: 3px;
 }
 
-div.attributes[id="attributes"] {
-  border-block-width: 1px 0;
-  border-inline-width: 0;
-  border-style: solid;
-  border-color: #f00;
-}
-
 /***** calendar *****/
 ul.cal div.closed {
   text-decoration: line-through;
